@@ -41,7 +41,7 @@ export default function LevelsScreen() {
   return (
     <View style={styles.container}>
       <Text style={styles.title}>Choose Lesson 📚 </Text>
-      ```
+
       {[1, 2, 3].map((level) => (
         <TouchableOpacity
           key={level}

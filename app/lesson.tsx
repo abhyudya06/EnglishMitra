@@ -270,9 +270,7 @@ Practice this sentence slowly and confidently 😄`,
               }}
               onPress={handleCorrect}
             >
-              ```
               <Text style={styles.buttonText}>I Said It Correctly ✅</Text>
-              ```
             </TouchableOpacity>
           </Animated.View>
 
