@@ -20,7 +20,7 @@ export default function HomeScreen() {
         style={styles.gradient}
       >
         <Text style={styles.title}>👋 Welcome Back </Text>
-        ```
+
         <Text style={styles.subtitle}>
           Continue improving your English today 🚀
         </Text>

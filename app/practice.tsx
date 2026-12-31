@@ -1,11 +1,11 @@
 import React, { useState } from "react";
 
 import {
-    ScrollView,
-    StyleSheet,
-    Text,
-    TouchableOpacity,
-    View,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TouchableOpacity,
+  View,
 } from "react-native";
 
 import { LinearGradient } from "expo-linear-gradient";
@@ -266,18 +266,14 @@ export default function PracticeScreen() {
               style={styles.languageButton}
               onPress={() => setLanguage("hindi")}
             >
-              ```
               <Text style={styles.buttonText}> Hindi</Text>
-              ```
             </TouchableOpacity>
 
             <TouchableOpacity
               style={styles.languageButton}
               onPress={() => setLanguage("marathi")}
             >
-              ```
               <Text style={styles.buttonText}> Marathi</Text>
-              ```
             </TouchableOpacity>
           </View>
 
